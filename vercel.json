@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    { "source": "/api/menu", "destination": "/api/menu" },
+    { "source": "/api/submit", "destination": "/api/submit" },
+    { "source": "/api/admin", "destination": "/api/admin" },
+    { "source": "/(.*)", "destination": "/public/index.html" }
+  ]
+}
